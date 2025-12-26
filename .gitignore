@@ -1,0 +1,39 @@
+# API 키 및 설정
+config.py
+.env
+
+# 사용자 데이터
+user_profiles.json
+*.json
+!eve_knowledge/*.json
+
+# 디스코드 채팅 백업
+*.html
+
+# 이미지
+*.jpg
+*.jpeg
+*.jfif
+*.png
+*.gif
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+

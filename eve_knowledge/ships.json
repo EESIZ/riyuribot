@@ -1,0 +1,74 @@
+{
+  "_meta": {
+    "description": "이브온라인 함선 정보",
+    "keywords": ["함선", "배", "쉽", "ship", "hull"],
+    "last_updated": "2024-12-25"
+  },
+  "categories": {
+    "frigate": {
+      "name_kr": "프리깃",
+      "name_en": "Frigate",
+      "description": "가장 작은 전투함. 빠르고 민첩하지만 화력과 방어력이 낮음.",
+      "ships": []
+    },
+    "destroyer": {
+      "name_kr": "디스트로이어",
+      "name_en": "Destroyer",
+      "description": "프리깃보다 크고 화력이 높음. 주로 프리깃 사냥용.",
+      "ships": []
+    },
+    "cruiser": {
+      "name_kr": "크루저",
+      "name_en": "Cruiser",
+      "description": "중형 함선. 균형 잡힌 화력과 방어력. PVP/PVE 다용도.",
+      "ships": []
+    },
+    "battlecruiser": {
+      "name_kr": "배틀크루저",
+      "name_en": "Battlecruiser",
+      "description": "크루저와 배틀쉽 중간. 높은 화력과 적당한 기동성.",
+      "ships": []
+    },
+    "battleship": {
+      "name_kr": "배틀쉽",
+      "name_en": "Battleship",
+      "description": "대형 전투함. 막강한 화력과 방어력, 낮은 기동성.",
+      "ships": []
+    },
+    "capital": {
+      "name_kr": "캐피탈",
+      "name_en": "Capital Ship",
+      "description": "초대형 함선. 드레드넛, 캐리어, 슈퍼캐리어, 타이탄 등.",
+      "ships": []
+    }
+  },
+  "factions": {
+    "amarr": {
+      "name": "아마르",
+      "traits": "레이저 무기, 아머 탱킹, 캡 의존도 높음"
+    },
+    "caldari": {
+      "name": "칼다리",
+      "traits": "미사일/하이브리드, 쉴드 탱킹, 전자전 특화"
+    },
+    "gallente": {
+      "name": "갈란테",
+      "traits": "하이브리드/드론, 아머 탱킹, 근접전 특화"
+    },
+    "minmatar": {
+      "name": "민마타",
+      "traits": "프로젝타일 무기, 쉴드/아머 혼합, 속도 빠름"
+    },
+    "triglavian": {
+      "name": "트리글라비안",
+      "traits": "엔트로픽 디스인테그레이터, 시간 따라 데미지 증가"
+    },
+    "pirate": {
+      "name": "해적 팩션",
+      "description": "거디스탄, 서펜티스, 산샤, 블러드레이더, 엔젤 등",
+      "traits": "두 팩션 보너스 결합, 강력하지만 비쌈"
+    }
+  },
+  "popular_ships": []
+}
+

@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "description": "이브온라인 모듈 및 피팅 정보",
+    "keywords": ["모듈", "피팅", "핏", "fit", "module", "장비"],
+    "last_updated": "2024-12-25"
+  },
+  "categories": {
+    "weapons": {
+      "name_kr": "무기",
+      "types": {
+        "turrets": {
+          "laser": "레이저 - 아마르, EM/Thermal 데미지, 캡 사용",
+          "hybrid": "하이브리드 - 칼다리/갈란테, Kinetic/Thermal",
+          "projectile": "프로젝타일 - 민마타, 탄약에 따라 데미지 변경, 캡 불필요"
+        },
+        "missiles": {
+          "description": "미사일 - 칼다리 특화, 탄약에 따라 데미지 타입 선택 가능",
+          "types": ["라이트 미사일", "헤비 미사일", "크루즈 미사일", "토피도"]
+        },
+        "drones": {
+          "description": "드론 - 갈란테 특화, 자동 공격하는 소형 유닛",
+          "sizes": ["라이트", "미디엄", "헤비", "센트리"]
+        }
+      }
+    },
+    "defense": {
+      "name_kr": "방어",
+      "types": {
+        "shield": {
+          "description": "쉴드 탱킹 - 칼다리/민마타, 미드슬롯 사용",
+          "modules": ["쉴드 익스텐더", "쉴드 부스터", "인빌", "앰플리파이어"]
+        },
+        "armor": {
+          "description": "아머 탱킹 - 아마르/갈란테, 로우슬롯 사용",
+          "modules": ["아머 플레이트", "아머 리페어러", "하드너", "이안코"]
+        },
+        "hull": {
+          "description": "헐 탱킹 - 비추천, 최후의 수단",
+          "modules": ["벌크헤드", "헐 리페어러"]
+        }
+      }
+    },
+    "propulsion": {
+      "name_kr": "추진",
+      "types": {
+        "afterburner": "애프터버너 - 속도 증가, 워프 방해 불가능",
+        "mwd": "MWD (마이크로워프드라이브) - 속도 대폭 증가, 시그니처 증가",
+        "mjd": "MJD (마이크로점프드라이브) - 100km 점프"
+      }
+    },
+    "ewar": {
+      "name_kr": "전자전",
+      "types": {
+        "warp_disruptor": "워프 디스럽터 - 워프 방해 (포인트)",
+        "warp_scrambler": "워프 스크램블러 - 워프 방해 + MWD/MJD 차단 (스크램)",
+        "web": "스테이시스 웨비파이어 - 속도 감소",
+        "neut": "에너지 뉴트럴라이저 - 캡 빼기",
+        "ecm": "ECM - 타겟팅 방해",
+        "damp": "센서 댐프너 - 락온 거리/속도 감소",
+        "td": "트래킹 디스럽터 - 터렛 명중률 감소",
+        "gd": "가이던스 디스럽터 - 미사일 명중률 감소"
+      }
+    }
+  },
+  "fitting_terms": {
+    "ehp": "Effective Hit Points - 실제 버틸 수 있는 데미지량",
+    "dps": "Damage Per Second - 초당 데미지",
+    "cap_stable": "캡 스테이블 - 캡이 무한히 유지됨",
+    "active_tank": "액티브 탱킹 - 리페어러로 지속 회복",
+    "buffer_tank": "버퍼 탱킹 - HP 최대로 쌓기",
+    "kite": "카이팅 - 거리 유지하며 싸우기",
+    "brawl": "브롤링 - 근접전"
+  }
+}
+

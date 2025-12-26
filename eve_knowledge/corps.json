@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "description": "이브온라인 콥/얼라이언스 정보 (특히 니수와 카르텔 관련)",
+    "keywords": ["콥", "얼라", "길드", "니수와", "nisuwa"],
+    "last_updated": "2024-12-25"
+  },
+  "nisuwa_cartel": {
+    "name": "Nisuwa Cartel",
+    "type": "한국인 커뮤니티/얼라이언스",
+    "description": "이브온라인 한국 플레이어 커뮤니티. 디스코드 서버 운영 중.",
+    "activities": [
+      "로우섹 PVP",
+      "팩션워페어",
+      "소규모 플릿전"
+    ],
+    "members_mentioned": [
+      "RI YURI",
+      "Ubom",
+      "Welchs",
+      "tuna Okanata",
+      "dogi",
+      "chense",
+      "import pytorch",
+      "Muzirangi"
+    ]
+  },
+  "major_alliances": {
+    "goonswarm": "군스웜 - 가장 큰 얼라이언스 중 하나, 델브 기반",
+    "pandemic_horde": "판데믹 호드 - 대형 뉴비 친화 얼라",
+    "test": "TEST Alliance Please Ignore",
+    "brave": "Brave Collective - 뉴비 친화",
+    "frt": "Fraternity - 중국 대형 얼라"
+  },
+  "korean_corps": {
+    "description": "한국인 콥/커뮤니티 목록",
+    "list": []
+  }
+}
+
